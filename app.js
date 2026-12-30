@@ -35,52 +35,52 @@ const CONFIG = {
 
 const SITES = [
   // Category 1 (14 slots)
-  { category: "Category 1 · Streaming", name: "Site #1", url: "" },
-  { category: "Category 1 · Streaming", name: "Site #2", url: "" },
-  { category: "Category 1 · Streaming", name: "Site #3", url: "" },
-  { category: "Category 1 · Streaming", name: "Site #4", url: "" },
-  { category: "Category 1 · Streaming", name: "Site #5", url: "" },
-  { category: "Category 1 · Streaming", name: "Site #6", url: "" },
-  { category: "Category 1 · Streaming", name: "Site #7", url: "" },
-  { category: "Category 1 · Streaming", name: "Site #8", url: "" },
-  { category: "Category 1 · Streaming", name: "Site #9", url: "" },
-  { category: "Category 1 · Streaming", name: "Site #10", url: "" },
-  { category: "Category 1 · Streaming", name: "Site #11", url: "" },
-  { category: "Category 1 · Streaming", name: "Site #12", url: "" },
-  { category: "Category 1 · Streaming", name: "Site #13", url: "" },
-  { category: "Category 1 · Streaming", name: "Site #14", url: "" },
+  { category: "Category 1 · Streaming", name: "PORN HUB", url: "https://www.pornhub.com/" },
+  { category: "Category 1 · Streaming", name: "XVIDEOS", url: "https://www.xvideos.com/" },
+  { category: "Category 1 · Streaming", name: "XNXX", url: "https://www.xnxx.com/" },
+  { category: "Category 1 · Streaming", name: "XHAMSTER", url: "https://xhamster.com/" },
+  { category: "Category 1 · Streaming", name: "RED TUBE", url: "https://www.redtube.com/" },
+  { category: "Category 1 · Streaming", name: "YOU PORN", url: "https://www.youporn.com/" },
+  { category: "Category 1 · Streaming", name: "SPANK BANG", url: "https://spankbang.com/" },
+  { category: "Category 1 · Streaming", name: "EPORNER", url: "https://www.eporner.com/" },
+  { category: "Category 1 · Streaming", name: "PORNTREX", url: "https://www.porntrex.com/" },
+  { category: "Category 1 · Streaming", name: "TUBE8", url: "https://www.tube8.com/" },
+  { category: "Category 1 · Streaming", name: "KEEZ MOVIES", url: "https://www.youporn.com/" },
+  { category: "Category 1 · Streaming", name: "DR TUBER", url: "https://m.drtuber.com/" },
+  { category: "Category 1 · Streaming", name: "HCLIPS", url: "https://www.hclips.com/" },
+  { category: "Category 1 · Streaming", name: "TNAFLIX", url: "https://www.tnaflix.com/" },
 
   // Category 2 (1 slot)
-  { category: "Category 2 · Live", name: "Site #15", url: "" },
+  { category: "Category 2 · Live", name: "CHATURBATE", url: "https://chaturbate.com/" },
 
   // Category 3 (5 slots)
-  { category: "Category 3 · Media & Reels", name: "Site #16", url: "" },
-  { category: "Category 3 · Media & Reels", name: "Site #17", url: "" },
-  { category: "Category 3 · Media & Reels", name: "Site #18", url: "" },
-  { category: "Category 3 · Media & Reels", name: "Site #19", url: "" },
-  { category: "Category 3 · Media & Reels", name: "Site #20", url: "" },
+  { category: "Category 3 · Media & Reels", name: "IMAGE FAP", url: "https://www.imagefap.com/" },
+  { category: "Category 3 · Media & Reels", name: "PORNPICS", url: "https://www.pornpics.com/" },
+  { category: "Category 3 · Media & Reels", name: "SEXCOM", url: "https://www.sex.com/en" },
+  { category: "Category 3 · Media & Reels", name: "PINTEREST 18+", url: "https://www.pinterest.com/" },
+  { category: "Category 3 · Media & Reels", name: "REDDIT NSFW", url: "https://www.reddit.com/r/nsfw" },
 
   // Category 4 (3 slots)
-  { category: "Category 4 · Communities", name: "Site #21", url: "" },
-  { category: "Category 4 · Communities", name: "Site #22", url: "" },
-  { category: "Category 4 · Communities", name: "Site #23", url: "" },
+  { category: "Category 4 · Communities", name: "GAYTUBE", url: "https://www.gaytube.com/" },
+  { category: "Category 4 · Communities", name: "WAYBIG", url: "https://www.waybig.com/" },
+  { category: "Category 4 · Communities", name: "QUEERCLICK", url: "https://www.queerclick.com/" },
 
   // Category 5 (3 slots)
-  { category: "Category 5 · Art & Design", name: "Site #24", url: "" },
-  { category: "Category 5 · Art & Design", name: "Site #25", url: "" },
-  { category: "Category 5 · Art & Design", name: "Site #26", url: "" },
+  { category: "Category 5 · Art & Design", name: "RULE34", url: "https://rule34.xxx/" },
+  { category: "Category 5 · Art & Design", name: "GELBOORU", url: "https://www.gelbooru.com/" },
+  { category: "Category 5 · Art & Design", name: "DANBOORU", url: "https://www.danbooru.donmai.us/" },
 
   // Category 6 (5 slots)
-  { category: "Category 6 · Reading", name: "Site #27", url: "" },
-  { category: "Category 6 · Reading", name: "Site #28", url: "" },
-  { category: "Category 6 · Reading", name: "Site #29", url: "" },
-  { category: "Category 6 · Reading", name: "Site #30", url: "" },
-  { category: "Category 6 · Reading", name: "Site #31", url: "" },
+  { category: "Category 6 · Reading", name: "LITEROTICA", url: "https://www.literotica.com/" },
+  { category: "Category 6 · Reading", name: "STORIES ONLINE", url: "https://www.storiesonline.net/" },
+  { category: "Category 6 · Reading", name: "SEX STORIES", url: "https://www.sexstories.com/" },
+  { category: "Category 6 · Reading", name: "LUSH STORIES", url: "https://www.lushstories.com/" },
+  { category: "Category 6 · Reading", name: "ASSTR", url: "https://www.asstr.org/" },
 
   // Category 7 (3 slots)
-  { category: "Category 7 · Tools & Databases", name: "Site #32", url: "" },
-  { category: "Category 7 · Tools & Databases", name: "Site #33", url: "" },
-  { category: "Category 7 · Tools & Databases", name: "Site #34", url: "" },
+  { category: "Category 7 · Tools & Databases", name: "IAFD", url: "https://www.iafd.com/" },
+  { category: "Category 7 · Tools & Databases", name: "FREEONES", url: "https://www.freeones.com/" },
+  { category: "Category 7 · Tools & Databases", name: "BOOBPEDIA", url: "https://www.boobpedia.com/" },
 ];
 
 /* ==========================================================================
